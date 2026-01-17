@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Al Toque Gourmet | Menú</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <div class="brand">
+        <div class="brand__logo">
+  <img src="img/logo.png" alt="Al Toque Gourmet">
+</div>
+
+        <h1>Menú del día</h1>
+        <p class="subtitle">Comida casera • Porciones abundantes • Pedidos por WhatsApp</p>
+      </div>
+
+      <div class="hero__cta">
+        <div class="priceBox">
+          <div class="priceBox__label">Menú con guarnición + pan</div>
+          <div class="priceBox__price">$ 5.500</div>
+          <div class="priceBox__note">Envíos: se cobra según la zona</div>
+        </div>
+
+        <button id="btnWhatsappTop" class="btn btn--whatsapp" type="button">
+          Pedir por WhatsApp
+        </button>
+        <div class="small">WhatsApp: <strong>381 693-0260</strong></div>
+      </div>
+    </div>
+  </header>
+<section class="promos">
+  <div class="container">
+    <h2>🔥 Promos del día</h2>
+
+    <div class="promoGrid">
+
+      <div class="promoCard">
+        <h3>Menú del día</h3>
+        <p>Con guarnición + pan</p>
+        <div class="promoPrice">$ 5.500</div>
+      </div>
+
+      <div class="promoCard">
+        <h3>Milanesa Napolitana</h3>
+        <p>Para compartir</p>
+        <div class="promoPrice">$ 15.000</div>
+      </div>
+
+      <div class="promoCard">
+        <h3>Suprema Napolitana</h3>
+        <p>Salsa, jamón y queso</p>
+        <div class="promoPrice">$ 7.000</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <main class="container section">
+    <h2>Opciones disponibles</h2>
+    <p class="muted">Seleccioná lo que querés y enviamos tu pedido por WhatsApp.</p>
+
+    <div class="grid" id="menuGrid">
+      <!-- Tarjetas -->
+      <label class="card">
+        <input type="checkbox" value="1/4 Pollo" />
+        <div class="card__content">
+          <div class="card__title">1/4 Pollo</div>
+          <div class="card__desc">Con guarnición + pan.</div>
+        </div>
+      </label>
+
+      <label class="card">
+        <input type="checkbox" value="Fideos caseros con salsa bolognesa" />
+        <div class="card__content">
+          <div class="card__title">Fideos caseros</div>
+          <div class="card__desc">Con salsa bolognesa.</div>
+        </div>
+      </label>
+
+      <label class="card">
+        <input type="checkbox" value="Escalope" />
+        <div class="card__content">
+          <div class="card__title">Escalope</div>
+          <div class="card__desc">Clásico y abundante.</div>
+        </div>
+      </label>
+
+      <label class="card">
+        <input type="checkbox" value="Suprema" />
+        <div class="card__content">
+          <div class="card__title">Suprema</div>
+          <div class="card__desc">Con guarnición + pan.</div>
+        </div>
+      </label>
+
+      <label class="card">
+        <input type="checkbox" value="Bombitas de queso" />
+        <div class="card__content">
+          <div class="card__title">Bombitas</div>
+          <div class="card__desc">De queso o carne.</div>
+        </div>
+      </label>
+
+      <label class="card">
+        <input type="checkbox" value="Bombitas de carne" />
+        <div class="card__content">
+          <div class="card__title">Bombitas</div>
+          <div class="card__desc">De carne o queso.</div>
+        </div>
+      </label>
+
+      <label class="card">
+        <input type="checkbox" value="Pastel de papa" />
+        <div class="card__content">
+          <div class="card__title">Pastel de papa</div>
+          <div class="card__desc">Casero y bien cargado.</div>
+        </div>
+      </label>
+
+      <label class="card">
+        <input type="checkbox" value="Tortilla de papa" />
+        <div class="card__content">
+          <div class="card__title">Tortilla de papa</div>
+          <div class="card__desc">Al punto, bien doradita.</div>
+        </div>
+      </label>
+    </div>
+
+    <section class="section form">
+      <h2>Datos para el pedido</h2>
+
+      <div class="formGrid">
+        <div class="field">
+          <label>Nombre</label>
+          <input id="nombre" type="text" placeholder="Tu nombre" />
+        </div>
+
+        <div class="field">
+          <label>Dirección</label>
+          <input id="direccion" type="text" placeholder="Calle y número, barrio" />
+        </div>
+
+        <div class="field">
+          <label>Teléfono</label>
+          <input id="telefono" type="tel" placeholder="Tu número" />
+        </div>
+
+        <div class="field">
+          <label>Método de pago</label>
+          <select id="pago">
+            <option value="">Seleccionar...</option>
+            <option>Efectivo</option>
+            <option>Transferencia</option>
+            <option>Mercado Pago</option>
+          </select>
+        </div>
+
+        <div class="field field--full">
+          <label>Notas (opcional)</label>
+          <textarea id="notas" rows="3" placeholder="Ej: sin cebolla, llevar cubiertos, tocar timbre..."></textarea>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="btnWhatsapp" class="btn btn--whatsapp" type="button">Enviar pedido por WhatsApp</button>
+        <button id="btnLimpiar" class="btn btn--ghost" type="button">Limpiar</button>
+      </div>
+
+      <p class="muted footnote">
+        *El envío se cobra según la zona. Te confirmamos el total por WhatsApp.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>AL TOQUE GOURMET</strong><br/>
+        Pedidos: <span class="mono">381 693-0260</span>
+      </div>
+      <div class="muted">© <span id="year"></span> Al Toque Gourmet</div>
+    </div>
+  </footer>
+
+  <script>
+    const phone = "5493816930260"; // WhatsApp en formato internacional (AR: 54 + 9 + número)
+    const btn1 = document.getElementById("btnWhatsapp");
+    const btnTop = document.getElementById("btnWhatsappTop");
+    const btnLimpiar = document.getElementById("btnLimpiar");
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function buildMessage() {
+      const selected = [...document.querySelectorAll('#menuGrid input[type="checkbox"]:checked')]
+        .map(i => "• " + i.value);
+
+      const nombre = document.getElementById("nombre").value.trim();
+      const direccion = document.getElementById("direccion").value.trim();
+      const telefono = document.getElementById("telefono").value.trim();
+      const pago = document.getElementById("pago").value.trim();
+      const notas = document.getElementById("notas").value.trim();
+
+      const lines = [];
+      lines.push("Hola! Quiero hacer un pedido en *Al Toque Gourmet* 🍽️");
+      lines.push("");
+      lines.push("*Pedido:*");
+      if (selected.length) lines.push(...selected);
+      else lines.push("• (no seleccioné opción, consulto disponibilidad)");
+
+      lines.push("");
+      lines.push("*Datos:*");
+      if (nombre) lines.push("Nombre: " + nombre);
+      if (direccion) lines.push("Dirección: " + direccion);
+      if (telefono) lines.push("Teléfono: " + telefono);
+      if (pago) lines.push("Pago: " + pago);
+      if (notas) {
+        lines.push("");
+        lines.push("*Notas:* " + notas);
+      }
+
+      lines.push("");
+      lines.push("¿Me confirmás el total? (Envío según zona)");
+      return lines.join("\n");
+    }
+
+    function openWhatsApp() {
+      const text = encodeURIComponent(buildMessage());
+      const url = `https://wa.me/${phone}?text=${text}`;
+      window.open(url, "_blank");
+    }
+
+    btn1.addEventListener("click", openWhatsApp);
+    btnTop.addEventListener("click", openWhatsApp);
+
+    btnLimpiar.addEventListener("click", () => {
+      document.querySelectorAll('#menuGrid input[type="checkbox"]').forEach(i => i.checked = false);
+      ["nombre","direccion","telefono","pago","notas"].forEach(id => {
+        const el = document.getElementById(id);
+        el.value = "";
+      });
+    });
+  </script>
+
+</body>
+</html>
